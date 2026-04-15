@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Quality Checker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>💧 Water Quality Checker</h1>
+        <p>Enter the parameters below to check if your water is safe to drink</p>
+    </div>
+
+    <div class="info-section">
+        <div class="info-card" id="infoCard">
+            <h3>💡 Parameter Info</h3>
+            <div id="infoContent">
+                <p class="info-placeholder">Click on any input field to see its explanation here</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="form-section">
+        <form id="waterForm">
+            <div class="form-grid">
+                <div class="input-group">
+                    <label for="ph">pH</label>
+                    <input type="text" id="ph" data-field="ph" autocomplete="off" placeholder="e.g. 7.0">
+                    <span class="error-text" id="error-ph"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="Hardness">Hardness</label>
+                    <input type="text" id="Hardness" data-field="Hardness" autocomplete="off" placeholder="e.g. 150">
+                    <span class="error-text" id="error-Hardness"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="Solids">Solids</label>
+                    <input type="text" id="Solids" data-field="Solids" autocomplete="off" placeholder="e.g. 10000">
+                    <span class="error-text" id="error-Solids"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="Chloramines">Chloramines</label>
+                    <input type="text" id="Chloramines" data-field="Chloramines" autocomplete="off" placeholder="e.g. 6.5">
+                    <span class="error-text" id="error-Chloramines"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="Sulfate">Sulfate</label>
+                    <input type="text" id="Sulfate" data-field="Sulfate" autocomplete="off" placeholder="e.g. 250">
+                    <span class="error-text" id="error-Sulfate"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="Conductivity">Conductivity</label>
+                    <input type="text" id="Conductivity" data-field="Conductivity" autocomplete="off" placeholder="e.g. 350">
+                    <span class="error-text" id="error-Conductivity"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="Organic_carbon">Organic Carbon</label>
+                    <input type="text" id="Organic_carbon" data-field="Organic_carbon" autocomplete="off" placeholder="e.g. 8">
+                    <span class="error-text" id="error-Organic_carbon"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="Trihalomethanes">Trihalomethanes</label>
+                    <input type="text" id="Trihalomethanes" data-field="Trihalomethanes" autocomplete="off" placeholder="e.g. 60">
+                    <span class="error-text" id="error-Trihalomethanes"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="Turbidity">Turbidity</label>
+                    <input type="text" id="Turbidity" data-field="Turbidity" autocomplete="off" placeholder="e.g. 3">
+                    <span class="error-text" id="error-Turbidity"></span>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button type="button" id="defaultBtn" class="btn-secondary">Use Default Values</button>
+                <button type="submit" id="checkBtn" class="btn-primary">Check Water Quality</button>
+            </div>
+        </form>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Analyzing water quality...</p>
+        </div>
+
+        <div id="resultCard" class="result-card hidden">
+            <div id="resultIcon"></div>
+            <h2 id="resultTitle"></h2>
+            <p id="resultMessage"></p>
+        </div>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
