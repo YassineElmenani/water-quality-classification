@@ -7,7 +7,7 @@ const fields = [
 ];
 
 const defaultValues = {
-  "ph": 9.445130,
+  "ph": 7.2,
   "Hardness": 145.805402,
   "Solids": 13168.529156,
   "Chloramines": 9.444471,
