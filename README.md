@@ -89,7 +89,7 @@ Target variable:
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone (https://github.com/YassineElmenani/water-quality-classification.git)
 cd water-quality-classification
 ```
 
@@ -145,14 +145,14 @@ POST /predict
 ```json
 {
   "ph": 7.2,
-  "Hardness": 150,
-  "Solids": 10000,
-  "Chloramines": 6.5,
-  "Sulfate": 250,
-  "Conductivity": 350,
-  "Organic_carbon": 8,
-  "Trihalomethanes": 60,
-  "Turbidity": 3
+  "Hardness": 145.805402,
+  "Solids": 13168.529156,
+  "Chloramines": 9.444471,
+  "Sulfate": 310.583374,
+  "Conductivity": 592.659021,
+  "Organic_carbon": 8.606397,
+  "Trihalomethanes": 77.577460,
+  "Turbidity": 3.875165
 }
 ```
 
@@ -226,8 +226,8 @@ POST /predict
 ## 👨‍💻 Authors
 
 * Yassen El Menani
-* [Student 2 Name]
-* [Student 3 Name]
+* Elmir Nassima
+* Abderrahim Harrat
 
 ---
 
